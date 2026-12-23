@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanchonete Exemplo</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,sans-serif;background:#fff8ee;color:#2b1d14;line-height:1.5}
+header{background:#b3261e;color:#fff;text-align:center;padding:40px 16px}
+h1{font-size:2rem}
+main{max-width:520px;margin:auto;padding:16px}
+h2{margin:24px 0 8px;color:#b3261e}
+.item{display:flex;justify-content:space-between;gap:12px;background:#fff;padding:12px;margin-bottom:8px;border-radius:10px}
+.item small{display:block;color:#6b5a50}
+.preco{font-weight:700;white-space:nowrap}
+.botao{display:block;text-align:center;background:#146c2e;color:#fff;padding:16px;border-radius:12px;text-decoration:none;font-weight:700;margin-top:24px}
+footer{text-align:center;padding:24px 16px;font-size:.85rem;color:#6b5a50}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🍔 Lanchonete Exemplo</h1>
+  <p>Lanches feitos na hora</p>
+</header>
+
+<main>
+  <h2>Cardápio</h2>
+  <div class="item"><div>X-Salada<small>Pão, carne, queijo, alface e tomate</small></div><span class="preco">R$ 18,00</span></div>
+  <div class="item"><div>X-Bacon<small>Pão, carne, queijo e bacon</small></div><span class="preco">R$ 22,00</span></div>
+  <div class="item"><div>Batata frita<small>Porção média</small></div><span class="preco">R$ 15,00</span></div>
+  <div class="item"><div>Refrigerante lata<small>350 ml</small></div><span class="preco">R$ 6,00</span></div>
+
+  <h2>Onde estamos</h2>
+  <p>Rua Exemplo, 123, Centro</p>
+  <p>Terça a domingo, das 18h às 23h</p>
+
+  <!-- Troque pelo número: 55 + DDD + telefone -->
+  <a class="botao" href="https://wa.me/5500000000000?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido.">Pedir pelo WhatsApp</a>
+</main>
+
+<footer>Site de demonstração. Nome, preços e endereço são fictícios.</footer>
+
+</body>
+</html>
